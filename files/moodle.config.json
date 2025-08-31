@@ -1,7 +1,7 @@
 {
     "app_id": "com.omran.app",
     "appname": "OMS LMS",
-    "versioncode": 5,
+    "versioncode": 6,
     "versionname": "1.0.0",
     "cache_update_frequency_usually": 420000,
     "cache_update_frequency_often": 1200000,
@@ -15,14 +15,14 @@
     "wsservice": "moodle_mobile_app",
     "demo_sites": {
         "student": {
-            "url": "https://lms.oms-modern.com/",
+            "url": "https://lms.oms-modern.com",
             "username": "student",
-            "password": "moodle"
+            "password": "moodle25"
         },
         "teacher": {
-            "url": "https://lms.oms-modern.com/",
+            "url": "https://lms.oms-modern.com",
             "username": "teacher",
-            "password": "moodle"
+            "password": "moodle25"
         }
     },
     "defaultZoomLevel": "none",
@@ -32,17 +32,18 @@
         "high": 120
     },
     "customurlscheme": "moodlemobile",
-    "sites": [{"url":"https://lms.oms-modern.com/"}],
+    "sites": [{"url":"https://lms.oms-modern.com"}],
     "multisitesdisplay": "",
     "sitefindersettings": {},
     "onlyallowlistedsites": false,
     "forcedefaultlanguage": false,
-    "privacypolicy": "https://moodle.net/moodle-app-privacy/",
-    "notificoncolor": "#24418e",
+    "privacypolicy": "https://lms.oms-modern.com",
+    "notificoncolor": "#f98012",
     "enableanalytics": false,
     "enableonboarding": true,
     "forceColorScheme": "",
     "forceLoginLogo": false,
+    "showTopLogo": "hidden",
     "ioswebviewscheme": "moodleappfs",
     "appstores": {
         "android": "com.omran.app",
@@ -79,5 +80,6 @@
             ]
         }
     },
-    "clearIABSessionWhenAutoLogin": "android"
+    "clearIABSessionWhenAutoLogin": "android",
+    "collapsibleItemsExpanded": false
 }
